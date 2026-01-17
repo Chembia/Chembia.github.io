@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of Chembia Vanaathirayan - Researcher & Tech Innovator. Expertise in AI, Data Analysis, and Computational Biology.">
+    <title>Chembia Vanaathirayan | Tech & Research Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="cursor-glow"></div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">CV.</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#leadership">Leadership</a></li>
+                <li><a href="#awards">Awards</a></li>
+                <li><a href="#contact" class="btn-primary">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container-split">
+                <div class="hero-text">
+                    <span class="eyebrow fade-in">Researcher, Developer, Leader</span>
+                    <h1 class="fade-in delay-100">Chembia <br><span class="highlight">Vanaathirayan</span></h1>
+                    <p class="hero-subtitle fade-in delay-200">
+                        Bridging the gap between <strong>AI research</strong>, <strong>Computational Biology</strong>,
+                        and <strong>Data Science</strong>.
+                        Building impactful solutions at NCSSM and beyond.
+                    </p>
+                    <div class="hero-cta fade-in delay-300">
+                        <a href="#experience" class="btn-primary">View Research</a>
+                        <a href="https://www.linkedin.com/in/chembia-vanaathirayan" target="_blank"
+                            class="btn-secondary"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                    </div>
+                </div>
+                <div class="hero-image fade-in delay-200">
+                    <div class="image-wrapper">
+                        <img src="assets/images/profile.jpg" alt="Chembia Vanaathirayan">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section">
+            <!-- (Kept existing content structure, just ensured flow) -->
+            <div class="container">
+                <div class="section-header">
+                    <h2>About Me</h2>
+                    <div class="line"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text fade-in-up">
+                        <p>
+                            I am a student researcher at the <strong>North Carolina School of Science and Mathematics
+                                (NCSSM)</strong>,
+                            class of 2026, with a passion for leveraging technology to solve complex scientific and
+                            social problems.
+                        </p>
+                        <p>
+                            My work spans across <strong>neuroeconomics</strong>, <strong>large language model (LLM)
+                                benchmarking</strong>,
+                            and <strong>computational biology</strong>. From optimizing AI workflows at Excelerate to
+                            modeling drug release kinetics,
+                            I thrive on turning data into actionable insights.
+                        </p>
+                        <div class="stats-row">
+                            <div class="stat-item">
+                                <span class="stat-number">4.77</span>
+                                <span class="stat-label">GPA</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">3+</span>
+                                <span class="stat-label">Research Areas</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">10K+</span>
+                                <span class="stat-label">Data Points Analyzed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESEARCH & EXPERIENCE SECTION (Gallery Mode) -->
+        <section id="experience" class="section bg-card">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Research & Experience</h2>
+                    <div class="line"></div>
+                </div>
+
+                <div class="research-grid">
+                    <!-- Item 1 -->
+                    <div class="research-card fade-in-up" data-modal="modal-excelerate">
+                        <div class="card-content">
+                            <div class="card-meta">May 2025 - Present</div>
+                            <h3>Excelerate</h3>
+                            <h4>Product & Research Intern</h4>
+                            <p>Directed an 8-member team auditing LLM-based tools. Delivered optimizing reports for
+                                AI-driven workflows.</p>
+                            <div class="tags">
+                                <span>LLMs</span><span>Project Management</span>
+                            </div>
+                            <button class="btn-link">View Project Details <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="research-card fade-in-up" data-modal="modal-thinkneuro">
+                        <div class="card-content">
+                            <div class="card-meta">Jan 2025 - Present</div>
+                            <h3>ThinkNeuro</h3>
+                            <h4>Neuroeconomics Research</h4>
+                            <p>Mined 50K+ publication records using R and Web of Science APIs to map trends and topic
+                                emergence.</p>
+                            <div class="tags">
+                                <span>R Language</span><span>Data Mining</span>
+                            </div>
+                            <button class="btn-link">View Research <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="research-card fade-in-up" data-modal="modal-compbio">
+                        <div class="card-content">
+                            <div class="card-meta">Aug 2025 - Present</div>
+                            <h3>Computational Biology</h3>
+                            <h4>Independent Study</h4>
+                            <p>Modeling drug release kinetics of bioengineered sutures for enhanced wound healing.</p>
+                            <div class="tags">
+                                <span>Biology</span><span>Modeling</span>
+                            </div>
+                            <button class="btn-link">View Study <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="research-card fade-in-up" data-modal="modal-math">
+                        <div class="card-content">
+                            <div class="card-meta">Summer 2025</div>
+                            <h3>NCSSM Summer Research</h3>
+                            <h4>Mathematics Researcher</h4>
+                            <p>Investigated open-ended mathematical problems, formalized proofs using LaTeX, and
+                                presented results.</p>
+                            <div class="tags">
+                                <span>Mathematics</span><span>LaTeX</span>
+                            </div>
+                            <button class="btn-link">View Proofs <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CREATIVE PORTFOLIO SECTION -->
+        <section id="creative" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Creative Portfolio</h2>
+                    <div class="line"></div>
+                </div>
+
+                <!-- Dance -->
+                <div class="creative-block fade-in-up">
+                    <h3><i class="fas fa-dancer"></i> Dance Portfolio</h3>
+                    <p class="block-desc">Exploring movement and expression through dance.</p>
+                    <div class="video-container">
+                        <video controls poster="assets/images/profile.jpg">
+                            <source src="assets/dance/Dance%20Portfolio.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                </div>
+
+                <!-- Photography -->
+                <div class="creative-block fade-in-up">
+                    <h3><i class="fas fa-camera"></i> Photography</h3>
+                    <p class="block-desc">Capturing moments and perspectives.</p>
+                    <div class="photo-grid">
+                        <div class="photo-item"><img src="assets/photography/Vanaathirayan_Chembia_Final-1.jpg"
+                                alt="Photography 1" loading="lazy"></div>
+                        <div class="photo-item"><img src="assets/photography/Vanaathirayan_Chembia_Final-7.jpg"
+                                alt="Photography 2" loading="lazy"></div>
+                        <div class="photo-item"><img src="assets/photography/adhbuta_photograph.jpg" alt="Adhbuta"
+                                loading="lazy"></div>
+                        <div class="photo-item"><img src="assets/photography/bhayanaka_photograph.jpg" alt="Bhayanaka"
+                                loading="lazy"></div>
+                        <div class="photo-item"><img src="assets/photography/hasya_photograph.jpg" alt="Hasya"
+                                loading="lazy"></div>
+                        <div class="photo-item"><img src="assets/photography/karuna_photograph.jpg" alt="Karuna"
+                                loading="lazy"></div>
+                        <div class="photo-item"><img src="assets/photography/Vanaathirayan_Chembia_Final-10.jpg"
+                                alt="Photography 7" loading="lazy"></div>
+                        <div class="photo-item"><img src="assets/photography/Vanaathirayan_Chembia_Final-2.jpg"
+                                alt="Photography 8" loading="lazy"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LEADERSHIP SECTION -->
+        <section id="leadership" class="section bg-card">
+            <section id="leadership" class="section">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Leadership</h2>
+                        <div class="line"></div>
+                    </div>
+                    <div class="cards-grid">
+                        <div class="card fade-in-up">
+                            <div class="card-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                            <h3>Virtual & In-Person Nonprofit Tutoring</h3>
+                            <h4>Executive Director (Aug 2021 - Present)</h4>
+                            <p>Scaled to 80+ tutor-student matches and grew tutor base by 60%. Implemented long-term
+                                tracking for student outcomes and lead a 6-person leadership team.</p>
+                        </div>
+                        <div class="card fade-in-up">
+                            <div class="card-icon"><i class="fas fa-network-wired"></i></div>
+                            <h3>NCSSM Data Science Forum</h3>
+                            <h4>Initiator & Leader (May 2025 - Present)</h4>
+                            <p>Mentored peer researchers on applying ML to real-world datasets. Leading weekly
+                                discussions on education reform datasets and policy modeling.</p>
+                        </div>
+                        <div class="card fade-in-up">
+                            <div class="card-icon"><i class="fas fa-users-cog"></i></div>
+                            <h3>NCSSM SG Executive Board</h3>
+                            <h4>Director of Online-Residential Comms (May 2025 - Present)</h4>
+                            <p>Designing infrastructure for ~200 online students to join residential forums. Launching
+                                Spring 2026 initiatives with NCSSM Registrar.</p>
+                        </div>
+                        <div class="card fade-in-up">
+                            <div class="card-icon"><i class="fas fa-flask"></i></div>
+                            <h3>AP Chemistry Teaching Assistant</h3>
+                            <h4>NCSSM Chemistry Dept (May 2025 - Present)</h4>
+                            <p>Supporting labs, quiz remediation, and reinforcement of AP concepts at office hours.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- AWARDS SECTION -->
+            <section id="awards" class="section bg-card">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Awards & Honors</h2>
+                        <div class="line"></div>
+                    </div>
+                    <div class="awards-list">
+                        <div class="award-item fade-in-up">
+                            <div class="award-date">Feb 2024</div>
+                            <div class="award-details">
+                                <h3>Winston-Salem Forsyth County Schools Human Relations Award</h3>
+                                <p>Recognition for outstanding contributions to human relations and community through
+                                    ViP Tutoring, data research, and volunteer service hours.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CONTACT SECTION -->
+            <section id="contact" class="section">
+                <div class="container">
+                    <div class="contact-box fade-in-up">
+                        <h2>Let's Connect</h2>
+                        <p>I'm always open to discussing new research opportunities, tech collaborations, or educational
+                            initiatives.</p>
+
+                        <div class="contact-links">
+                            <a href="mailto:chembia021@gmail.com" class="contact-btn">
+                                <i class="fas fa-envelope"></i> chembia021@gmail.com
+                            </a>
+                            <a href="https://www.linkedin.com/in/chembia-vanaathirayan" target="_blank"
+                                class="contact-btn">
+                                <i class="fab fa-linkedin"></i> LinkedIn
+                            </a>
+                            <div class="location">
+                                <i class="fas fa-map-marker-alt"></i> Winston-Salem, NC
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+    </main>
+
+    <!-- MODALS -->
+    <!-- Excelerate Modal -->
+    <div id="modal-excelerate" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Excelerate - Product & Research Intern</h2>
+            <div class="modal-body">
+                <h3>Prompt Engineering Research</h3>
+                <ul>
+                    <li>Directed an 8-member team auditing LLM-based tools.</li>
+                    <li>Delivered optimizing reports for AI-driven workflows.</li>
+                </ul>
+                <div class="modal-gallery">
+                    <a href="assets/research/Prompt%20Engineering%20Research/Report%20-%20Prompt%20Engineering%20Research.pdf"
+                        class="btn-download" target="_blank"><i class="fas fa-file-pdf"></i> View Report</a>
+                    <a href="assets/research/Prompt%20Engineering%20Research/Presentation%20-%20Prompt%20Engineering%20Research.pptx"
+                        class="btn-download"><i class="fas fa-file-powerpoint"></i> View Slides</a>
+                </div>
+
+                <h3 style="margin-top: 20px;">AI Data Analysis (Student Performance)</h3>
+                <ul>
+                    <li>Led modeling pipeline on 10K+ rows of user behavior data.</li>
+                    <li>Developed ML-based retention strategies.</li>
+                </ul>
+                <div class="modal-gallery">
+                    <a href="assets/research/Student%20Performance%20Research%20in%20Data%20Science/Student%20Performance%20Analysis%20Report.pdf"
+                        class="btn-download" target="_blank"><i class="fas fa-file-pdf"></i> View Analysis</a>
+                    <a href="assets/research/Presentation%20-%20AI%20Data%20Analysis%20Internship.pptx"
+                        class="btn-download"><i class="fas fa-file-powerpoint"></i> View Presentation</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ThinkNeuro Modal -->
+    <div id="modal-thinkneuro" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>ThinkNeuro Research</h2>
+            <div class="modal-body">
+                <ul>
+                    <li>Mined 50K+ publication records using R and Web of Science APIs.</li>
+                    <li>Mapped trends and topic emergence in Neuroeconomics.</li>
+                </ul>
+                <div class="modal-gallery">
+                    <a href="assets/research/Neuroeconomics%20Research%20Poster%20-%20ThinkNeuro.png"
+                        class="btn-download" target="_blank"><i class="fas fa-image"></i> View Poster</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CompBio Modal -->
+    <div id="modal-compbio" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Computational Biology Independent Study</h2>
+            <div class="modal-body">
+                <ul>
+                    <li>Modeling drug release kinetics of bioengineered sutures.</li>
+                    <li>Focus on enhanced wound healing applications.</li>
+                </ul>
+                <div class="modal-gallery">
+                    <p class="note-small">Project files coming soon.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Math Modal -->
+    <div id="modal-math" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>NCSSM Summer Mathematics Research</h2>
+            <div class="modal-body">
+                <ul>
+                    <li>Investigated open-ended mathematical problems, formalized proofs using LaTeX.</li>
+                </ul>
+                <div class="modal-gallery">
+                    <a href="assets/research/Fair%20Die%20Mathematical%20Proof%20-%20Research%20in%20Math.pdf"
+                        class="btn-download" target="_blank"><i class="fas fa-file-pdf"></i> View Fair Die Proof</a>
+                    <a href="assets/research/Paper%20on%20Graph%20Theory%20-%20Research%20in%20Math.pdf"
+                        class="btn-download" target="_blank"><i class="fas fa-file-pdf"></i> View Graph Theory Paper</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Chembia Vanaathirayan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
